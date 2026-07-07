@@ -1,5 +1,6 @@
 #include "functions.h"
 
+
 int factorial(int n) { return 0; }
 int reverseNumber(int n) { return 0; }
 int sumDigits(int n) { return 0; }
